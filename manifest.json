@@ -1,0 +1,24 @@
+{
+  "name": "Ammar Saeed \u2014 GIS Specialist \u00b7 GIS Developer",
+  "short_name": "Ammar Saeed",
+  "description": "Portfolio of Ammar Saeed, GIS Specialist and GIS Developer based in Alexandria, Egypt.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a2536",
+  "theme_color": "#0a2536",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
